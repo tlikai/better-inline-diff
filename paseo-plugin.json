@@ -1,0 +1,18 @@
+{
+  "id": "better-inline-diff",
+  "name": "Better Inline Diff",
+  "description": "Click any edit task in chat mode to expand a Better Paseo-styled inline file diff with line numbers and intraline highlights.",
+  "translations": {
+    "zh-CN": {
+      "description": "在 Chat 模式下点击 edit 任务行，即可按 Better Paseo 风格在行内展开或收起文件 Diff。"
+    }
+  },
+  "media": [
+    "assets/01-inline-diff-dark.png",
+    "assets/02-inline-diff-light.png",
+    "assets/03-settings-screen.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.18.2"
+  }
+}
